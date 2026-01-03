@@ -1,0 +1,25 @@
+/node_modules
+/app/generated/prisma
+/build/*
+/build
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.docker
+
+# Keep example file
+!.env.example
+.next
+
+# Uploads directory (keep structure, ignore files)
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+/docs
+
+# Screenshots directory
+/screenshots
